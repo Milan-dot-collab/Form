@@ -1,0 +1,69 @@
+        body{
+            background-image: url("https://images.unsplash.com/photo-1542708993627-b6e5bbae43c4?q=80&w=1144&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            background-size:cover;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 40px;
+            background-color:grey;
+            color:#ae49f1;
+        }
+        form{
+            background: transparent ;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            max-width: 400px;
+            backdrop-filter: blur(5px);
+            margin: auto;
+            padding: 20px;
+            border: 1px solid black;
+            border-radius: 6px;
+           
+        }    
+        h2{
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        label{
+            display: block;
+            margin: 12px 0 6px;
+            font-weight: bold;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        input[type="city"],
+        input[type="state"],
+        input[type="bio"],
+        button,
+        select,textarea
+             {
+                width:100%;
+                padding: 8px;
+                box-sizing: border-box;
+                border-radius: 4px;
+                border: 1px solid black;
+
+             }
+         textarea{
+            resize: vertical;
+            height: 80px;
+             }
+        button[type="reset"],
+        input[type="submit"]{
+            margin-top: 20px;
+            padding: 10px;
+            width: 100%;
+            background-color: #007bff;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button[type="reset"]:hover,
+        input[type="submit"]:hover{
+        background-color: #0056b3;
+      }
